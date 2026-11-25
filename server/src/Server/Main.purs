@@ -163,7 +163,7 @@ resolveStoreDir :: Effect String
 resolveStoreDir = do
   md <- Process.lookupEnv "PWYF_STORE_DIR"
   pure $ fromMaybe
-    "/Users/afc/work/afc-work/infovore-larder-db/data/producing-with-your-feet"
+    "/Users/afc/work/afc-work/music/producing-with-your-feet/store"
     md
 
 main :: ServerM

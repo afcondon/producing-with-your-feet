@@ -17,7 +17,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SNAP = os.path.join(REPO, "static", "preset-backup-2026-04-14")
 IMPORT = os.path.join(REPO, "static", "cb-presets-import.json")
-DEFAULT_STORE = "/Users/afc/work/afc-work/infovore-larder-db/data/producing-with-your-feet"
+DEFAULT_STORE = "/Users/afc/work/afc-work/music/producing-with-your-feet/store"
 
 
 def load(path, default):
