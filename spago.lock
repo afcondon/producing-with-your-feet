@@ -781,7 +781,7 @@
     },
     "extra_packages": {
       "glassbox": {
-        "path": "../../purescript-hylograph-libs/purescript-glassbox/core"
+        "path": "../../purescript-hylograph-libs/purescript-glassbox"
       },
       "helm": {
         "path": "../helm"
@@ -1249,15 +1249,18 @@
     },
     "glassbox": {
       "type": "local",
-      "path": "../../purescript-hylograph-libs/purescript-glassbox/core",
+      "path": "../../purescript-hylograph-libs/purescript-glassbox",
       "dependencies": [
         "argonaut-core",
         "arrays",
+        "bifunctors",
         "codec",
         "codec-argonaut",
+        "control",
         "either",
         "foldable-traversable",
         "foreign-object",
+        "integers",
         "maybe",
         "numbers",
         "ordered-collections",
@@ -1610,6 +1613,8 @@
         "ordered-collections",
         "prelude",
         "strings",
+        "web-dom",
+        "web-events",
         "web-uievents"
       ]
     },

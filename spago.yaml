@@ -82,4 +82,4 @@ workspace:
     # State machines as data artifacts (static/machines/*.json), run by
     # Glassbox.Run.step; the Twister's owner is the first.
     glassbox:
-      path: ../../purescript-hylograph-libs/purescript-glassbox/core
+      path: ../../purescript-hylograph-libs/purescript-glassbox
