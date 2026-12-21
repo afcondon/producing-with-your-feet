@@ -7,7 +7,6 @@ package:
     - codec-argonaut: ">=10.0.0 <11.0.0"
     - colors: ">=7.0.1 <8.0.0"
     - console: ">=6.1.0 <7.0.0"
-    - datetime: ">=6.1.0 <7.0.0"
     - effect: ">=4.0.0 <5.0.0"
     - either: ">=6.1.0 <7.0.0"
     - foldable-traversable: ">=6.0.0 <7.0.0"
@@ -16,25 +15,27 @@ package:
     - halogen-subscriptions: ">=2.0.0 <3.0.0"
     - glassbox
     - helm
-    - hylograph-graph
-    - hylograph-selection
-    - hylograph-transitions
+    - hylograph-selection: ">=0.5.3 <0.6.0"
     - integers: ">=6.0.0 <7.0.0"
     - itajara-client
     - itajara-controllers
     - js-date: ">=8.0.0 <9.0.0"
     - maybe: ">=6.0.0 <7.0.0"
-    - newtype: ">=5.0.0 <6.0.0"
     - numbers: ">=9.0.1 <10.0.0"
     - ordered-collections: ">=3.2.0 <4.0.0"
     - prelude: ">=6.0.2 <7.0.0"
     - strings: ">=6.0.1 <7.0.0"
-    - transformers: ">=6.1.0 <7.0.0"
     - tuples: ">=7.0.0 <8.0.0"
     - web-events: ">=4.0.0 <5.0.0"
     - web-html: ">=4.1.1 <5.0.0"
     - web-storage: ">=5.0.0 <6.0.0"
     - web-uievents: ">=5.0.0 <6.0.0"
+    - bifunctors: ">=6.1.1 <7.0.0"
+    - const: ">=6.0.1 <7.0.0"
+    - control: ">=6.0.1 <7.0.0"
+    - exceptions: ">=6.1.1 <7.0.0"
+    - tailrec: ">=6.1.1 <7.0.0"
+    - web-dom: ">=6.0.0 <7.0.0"
   build:
     strict: true
   test:
@@ -43,6 +44,7 @@ package:
     # from itajara's surface; this suite still checks two of its pure pieces
     # (`Slots`' state words, `Wave`'s edges), written when the page was here.
     dependencies:
+      - enums
       - itajara-surface
   # **The outfile lives here so it cannot be forgotten on the command line.**
   # `spago bundle` without `-p` builds, prints a success line, and only then
@@ -59,7 +61,7 @@ package:
 
 workspace:
   packageSet:
-    registry: 77.13.1
+    registry: 87.4.0
   extraPackages:
     hylograph-selection: 0.5.3
     hylograph-graph: 0.3.0
