@@ -15,7 +15,7 @@ package:
     - halogen-subscriptions: ">=2.0.0 <3.0.0"
     - glassbox
     - helm
-    - hylograph-selection: ">=0.5.3 <0.6.0"
+    - hylograph-selection: ">=0.5.3 <3.0.0"
     - integers: ">=6.0.0 <7.0.0"
     - itajara-client
     - itajara-controllers
@@ -61,7 +61,7 @@ package:
 
 workspace:
   packageSet:
-    registry: 87.4.0
+    registry: 88.0.0
   extraPackages:
     hylograph-selection: 0.5.3
     hylograph-graph: 0.3.0
