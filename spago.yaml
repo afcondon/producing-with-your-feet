@@ -61,7 +61,7 @@ package:
 
 workspace:
   packageSet:
-    registry: 88.0.0
+    registry: 88.0.1
   extraPackages:
     hylograph-selection: 0.5.3
     hylograph-graph: 0.3.0
