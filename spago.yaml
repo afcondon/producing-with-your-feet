@@ -55,9 +55,6 @@ package:
     module: Main
     outfile: static/index.js
     platform: browser
-  publish:
-    license: MIT
-    version: 0.1.0
 
 workspace:
   packageSet:
