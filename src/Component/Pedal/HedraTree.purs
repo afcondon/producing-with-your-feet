@@ -513,7 +513,7 @@ mainKeyboard keys rootSemitone scaleSemitones chromatic v1 v2 v3 callbacks =
   in
     siblings
       [ -- White keys (clickable)
-        forEach "main-white" Group whiteKeys mainKeyId \k ->
+        forEach "main-white" whiteKeys mainKeyId \k ->
           let isRoot = k.semitone == rootSemitone `mod` 12
               ccVal = semitoneToKeyCC k.semitone
           in withBehaviors [ onClick (callbacks.onSegmentClick ccKey ccVal) ]
@@ -530,7 +530,7 @@ mainKeyboard keys rootSemitone scaleSemitones chromatic v1 v2 v3 callbacks =
                , staticStr "style" "cursor:pointer"
                ] []
       , -- Black keys (clickable)
-        forEach "main-black" Group blackKeys mainKeyId \k ->
+        forEach "main-black" blackKeys mainKeyId \k ->
           let ccVal = semitoneToKeyCC k.semitone
           in withBehaviors [ onClick (callbacks.onSegmentClick ccKey ccVal) ]
              $ elem Rect

@@ -177,7 +177,7 @@ pedalTree layout ps callbacks =
 -- | Column headers from group labels
 columnHeaders :: PedalLayout -> Tree
 columnHeaders layout =
-  forEach "column-headers" Group layout.groups (\g -> g.id) \group ->
+  forEach "column-headers" layout.groups (\g -> g.id) \group ->
     let idx = fromMaybe 0 (findIndex_ (\g -> g.id == group.id) layout.groups)
         x = colXFor layout.viewBox.width layout.columns idx
     in elem Text
@@ -194,7 +194,7 @@ columnHeaders layout =
 -- | All knobs
 knobsTree :: PedalLayout -> PedalState -> PedalCallbacks -> Tree
 knobsTree layout ps callbacks =
-  forEach "knobs" Group layout.knobs knobKey \knob ->
+  forEach "knobs" layout.knobs knobKey \knob ->
     knobTree layout knob ps callbacks
 
 knobKey :: KnobDef -> String
@@ -409,7 +409,7 @@ labelText x y fontSize fontWeight color text =
 -- | Footswitches
 footswitchesTree :: PedalLayout -> PedalState -> PedalCallbacks -> Tree
 footswitchesTree layout ps callbacks =
-  forEach "footswitches" Group layout.footswitches (\fs -> show fs.col) \fs ->
+  forEach "footswitches" layout.footswitches (\fs -> show fs.col) \fs ->
     footswitchTree layout fs ps callbacks
 
 footswitchTree :: PedalLayout -> FootswitchDef -> PedalState -> PedalCallbacks -> Tree
